@@ -1,0 +1,33 @@
+ПРОСТОЙ ЗАПУСК НА TERMUX — БЕЗ PIP
+
+Эта версия не требует FastAPI, uvicorn, pydantic или pyTelegramBotAPI.
+Ошибка pydantic-core больше не возникает.
+
+1. Распакуйте архив в Download.
+
+2. Откройте Termux и выполните:
+
+termux-setup-storage
+pkg update -y
+pkg install python cloudflared -y
+
+3. Откройте файл config.py и вставьте НОВЫЙ токен бота:
+
+BOT_TOKEN = "сюда_токен"
+
+Сохраните файл. Не отправляйте токен другим людям.
+
+4. В Termux перейдите в папку проекта:
+
+cd /sdcard/Download/telegram-miniapp-tablet-easy
+
+5. Запустите:
+
+python run_tablet.py
+
+6. Дождитесь «✅ ВСЁ ЗАПУЩЕНО».
+
+7. Откройте бота, отправьте /start и нажмите кнопку приложения.
+
+Ничего через pip устанавливать не нужно.
+Не закрывайте Termux во время работы.
